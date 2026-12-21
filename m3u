@@ -1,0 +1,12 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Sport tv 1" group-title="Desporto",Sport tv 1
+https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv1.m3u8?exp=1797956683&sig=b6e105fe6be180b1ad79d9db5b76d6cda601bfc09f51e97808f71eaded1b52e2
+
+#EXTINF:-1 tvg-name="Sport tv 2" group-title="Desporto",Sport tv 2
+https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv2.m3u8?exp=1797962302&sig=f06b9adcee40bdd825d6a19d7d31f2861d3037ed566b6a8f7a2bc621b7cdfbdb
+
+#EXTINF:-1 tvg-name="Sport tv 3" group-title="Desporto",Sport tv 3
+https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv3.m3u8?exp=1797962313&sig=513b5f51a71bed23ec643486b6ac2cf89ed16628accc00fcdbcd21f2bc1a2de5
+
+#EXTINF:-1 tvg-name="Sport tv 4" group-title="Desporto",Sport tv 4
+https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv4.m3u8?exp=1797962340&sig=27248e8d2a9b93fb09a2c98a0eee9ff54bbcae819ce88fe3e7f39723fa0912b0
