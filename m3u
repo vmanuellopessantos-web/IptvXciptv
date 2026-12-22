@@ -13,3 +13,6 @@ https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv4.m3u8?exp=1797962340&s
 
 #EXTINF:-1 tvg-name="Sport tv 5" group-title="Desporto",Sport tv 5
 https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv5.m3u8?exp=1797962342&sig=e0a292407e3d7f55afb85f6571dbf98330c7d92d833dc87743569c82077cd72c
+
+#EXTINF:-1 tvg-name="Sport tv 6" group-title="Desporto",Sport tv 6
+https://c69e439124f3-tvvio.baby-beamup.club/hls/pt_sportv6.m3u8?exp=1888050772&sig=c29b35f9e6a0b3da990b689f360e5e0e34253c94e9bdd7df316137c5415235cf
